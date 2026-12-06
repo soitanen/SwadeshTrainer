@@ -1,0 +1,834 @@
+{
+ "topics": [
+  {
+   "id": "general",
+   "nameRu": "Общие фразы",
+   "phrases": [
+    {
+     "translations": {
+      "ru": "Здравствуйте!",
+      "es": "Hola!",
+      "pt": "Olá!",
+      "fr": "Bonjour !",
+      "it": "Salve!",
+      "en": "Hello!",
+      "de": "Hallo!",
+      "sv": "Hej!",
+      "tt": "Сәлам!",
+      "tr": "Merhaba!",
+      "fi": "Hei!",
+      "el": "Γεια σας!"
+     }
+    },
+    {
+     "translations": {
+      "ru": "До свидания!",
+      "es": "Adiós!",
+      "pt": "Adeus!",
+      "fr": "Au revoir !",
+      "it": "Arrivederci!",
+      "en": "Goodbye!",
+      "de": "Auf Wiedersehen!",
+      "sv": "Hej då!",
+      "tt": "Сав булыгыз!",
+      "tr": "Hoşça kalın!",
+      "fi": "Näkemiin!",
+      "el": "Αντίο!"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Спасибо большое!",
+      "es": "Muchas gracias!",
+      "pt": "Muito obrigado!",
+      "fr": "Merci beaucoup !",
+      "it": "Grazie mille!",
+      "en": "Thank you very much!",
+      "de": "Vielen Dank!",
+      "sv": "Tack så mycket!",
+      "tt": "Зур рәхмәт!",
+      "tr": "Çok teşekkür ederim!",
+      "fi": "Kiitos paljon!",
+      "el": "Ευχαριστώ πολύ!"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Извините!",
+      "es": "Perdón!",
+      "pt": "Desculpe!",
+      "fr": "Pardon !",
+      "it": "Scusi!",
+      "en": "Excuse me!",
+      "de": "Entschuldigung!",
+      "sv": "Ursäkta!",
+      "tt": "Гафу итегез!",
+      "tr": "Özür dilerim!",
+      "fi": "Anteeksi!",
+      "el": "Συγγνώμη!"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Да.",
+      "es": "Sí.",
+      "pt": "Sim.",
+      "fr": "Oui.",
+      "it": "Sì.",
+      "en": "Yes.",
+      "de": "Ja.",
+      "sv": "Ja.",
+      "tt": "Әйе.",
+      "tr": "Evet.",
+      "fi": "Kyllä.",
+      "el": "Ναι."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Нет.",
+      "es": "No.",
+      "pt": "Não.",
+      "fr": "Non.",
+      "it": "No.",
+      "en": "No.",
+      "de": "Nein.",
+      "sv": "Nej.",
+      "tt": "Юк.",
+      "tr": "Hayır.",
+      "fi": "Ei.",
+      "el": "Όχι."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Я не понимаю.",
+      "es": "No entiendo.",
+      "pt": "Não entendo.",
+      "fr": "Je ne comprends pas.",
+      "it": "Non capisco.",
+      "en": "I don't understand.",
+      "de": "Ich verstehe nicht.",
+      "sv": "Jag förstår inte.",
+      "tt": "Аңламыйм.",
+      "tr": "Anlamıyorum.",
+      "fi": "En ymmärrä.",
+      "el": "Δεν καταλαβαίνω."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Вы говорите по-английски?",
+      "es": "¿Habla inglés?",
+      "pt": "Fala inglês?",
+      "fr": "Parlez-vous anglais ?",
+      "it": "Parla inglese?",
+      "en": "Do you speak English?",
+      "de": "Sprechen Sie Englisch?",
+      "sv": "Pratar du engelska?",
+      "tt": "Инглизчә сөйләшәсезме?",
+      "tr": "İngilizce biliyor musunuz?",
+      "fi": "Puhutteko englantia?",
+      "el": "Μιλάτε αγγλικά;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Где туалет?",
+      "es": "¿Dónde está el baño?",
+      "pt": "Onde é o banheiro?",
+      "fr": "Où sont les toilettes ?",
+      "it": "Dov'è il bagno?",
+      "en": "Where is the toilet?",
+      "de": "Wo ist die Toilette?",
+      "sv": "Var är toaletten?",
+      "tt": "Туалет кайда?",
+      "tr": "Tuvalet nerede?",
+      "fi": "Missä vessa on?",
+      "el": "Πού είναι η τουαλέτα;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Меня зовут…",
+      "es": "Me llamo…",
+      "pt": "Meu nome é…",
+      "fr": "Je m'appelle…",
+      "it": "Mi chiamo…",
+      "en": "My name is…",
+      "de": "Ich heiße…",
+      "sv": "Jag heter…",
+      "tt": "Минем исемем…",
+      "tr": "Benim adım…",
+      "fi": "Nimeni on…",
+      "el": "Με λένε…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cafe",
+   "nameRu": "В кафе",
+   "phrases": [
+    {
+     "translations": {
+      "ru": "Кофе, пожалуйста.",
+      "es": "Un café, por favor.",
+      "pt": "Um café, por favor.",
+      "fr": "Un café, s'il vous plaît.",
+      "it": "Un caffè, per favore.",
+      "en": "A coffee, please.",
+      "de": "Einen Kaffee, bitte.",
+      "sv": "En kaffe, tack.",
+      "tt": "Кофе, зинһар.",
+      "tr": "Bir kahve, lütfen.",
+      "fi": "Kahvi, kiitos.",
+      "el": "Έναν καφέ, παρακαλώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Меню, пожалуйста.",
+      "es": "La carta, por favor.",
+      "pt": "O menu, por favor.",
+      "fr": "La carte, s'il vous plaît.",
+      "it": "Il menù, per favore.",
+      "en": "The menu, please.",
+      "de": "Die Karte, bitte.",
+      "sv": "Menyn, tack.",
+      "tt": "Меню, зинһар.",
+      "tr": "Menüyü, lütfen.",
+      "fi": "Ruokalistan, kiitos.",
+      "el": "Τον κατάλογο, παρακαλώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Счёт, пожалуйста.",
+      "es": "La cuenta, por favor.",
+      "pt": "A conta, por favor.",
+      "fr": "L'addition, s'il vous plaît.",
+      "it": "Il conto, per favore.",
+      "en": "The bill, please.",
+      "de": "Die Rechnung, bitte.",
+      "sv": "Notan, tack.",
+      "tt": "Хисапны, зинһар.",
+      "tr": "Hesabı, lütfen.",
+      "fi": "Laskun, kiitos.",
+      "el": "Τον λογαριασμό, παρακαλώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Вода, пожалуйста.",
+      "es": "Agua, por favor.",
+      "pt": "Água, por favor.",
+      "fr": "De l'eau, s'il vous plaît.",
+      "it": "Acqua, per favore.",
+      "en": "Water, please.",
+      "de": "Wasser, bitte.",
+      "sv": "Vatten, tack.",
+      "tt": "Су, зинһар.",
+      "tr": "Su, lütfen.",
+      "fi": "Vettä, kiitos.",
+      "el": "Νερό, παρακαλώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Спасибо!",
+      "es": "Gracias!",
+      "pt": "Obrigado!",
+      "fr": "Merci !",
+      "it": "Grazie!",
+      "en": "Thank you!",
+      "de": "Danke!",
+      "sv": "Tack!",
+      "tt": "Рәхмәт!",
+      "tr": "Teşekkürler!",
+      "fi": "Kiitos!",
+      "el": "Ευχαριστώ!"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Очень вкусно.",
+      "es": "Está muy rico.",
+      "pt": "Está muito bom.",
+      "fr": "C'est très bon.",
+      "it": "È molto buono.",
+      "en": "It's very tasty.",
+      "de": "Es ist sehr lecker.",
+      "sv": "Det är mycket gott.",
+      "tt": "Бик тәмле.",
+      "tr": "Çok lezzetli.",
+      "fi": "Se on erittäin hyvää.",
+      "el": "Είναι πολύ νόστιμο."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Ещё один кофе, пожалуйста.",
+      "es": "Otro café, por favor.",
+      "pt": "Outro café, por favor.",
+      "fr": "Un autre café, s'il vous plaît.",
+      "it": "Un altro caffè, per favore.",
+      "en": "Another coffee, please.",
+      "de": "Noch einen Kaffee, bitte.",
+      "sv": "En kaffe till, tack.",
+      "tt": "Тагын бер кофе, зинһар.",
+      "tr": "Bir kahve daha, lütfen.",
+      "fi": "Vielä yksi kahvi, kiitos.",
+      "el": "Ακόμη έναν καφέ, παρακαλώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Без сахара.",
+      "es": "Sin azúcar.",
+      "pt": "Sem açúcar.",
+      "fr": "Sans sucre.",
+      "it": "Senza zucchero.",
+      "en": "Without sugar.",
+      "de": "Ohne Zucker.",
+      "sv": "Utan socker.",
+      "tt": "Шикәрсез.",
+      "tr": "Şekersiz.",
+      "fi": "Ilman sokeria.",
+      "el": "Χωρίς ζάχαρη."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Что вы рекомендуете?",
+      "es": "¿Qué recomienda?",
+      "pt": "O que recomenda?",
+      "fr": "Que recommandez-vous ?",
+      "it": "Cosa consiglia?",
+      "en": "What do you recommend?",
+      "de": "Was empfehlen Sie?",
+      "sv": "Vad rekommenderar du?",
+      "tt": "Ни тәкъдим итәсез?",
+      "tr": "Ne önerirsiniz?",
+      "fi": "Mitä suosittelette?",
+      "el": "Τι προτείνετε;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Мне понравилось.",
+      "es": "Me ha gustado.",
+      "pt": "Gostei.",
+      "fr": "Ça m'a plu.",
+      "it": "Mi è piaciuto.",
+      "en": "I liked it.",
+      "de": "Es hat mir geschmeckt.",
+      "sv": "Det smakade bra.",
+      "tt": "Ошады.",
+      "tr": "Beğendim.",
+      "fi": "Pidin siitä.",
+      "el": "Μου άρεσε."
+     }
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "nameRu": "В магазине",
+   "phrases": [
+    {
+     "translations": {
+      "ru": "Сколько это стоит?",
+      "es": "¿Cuánto cuesta?",
+      "pt": "Quanto custa?",
+      "fr": "Combien ça coûte ?",
+      "it": "Quanto costa?",
+      "en": "How much does it cost?",
+      "de": "Wie viel kostet das?",
+      "sv": "Vad kostar det?",
+      "tt": "Бу ничә тора?",
+      "tr": "Bu ne kadar?",
+      "fi": "Paljonko tämä maksaa?",
+      "el": "Πόσο κάνει αυτό;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Мне это нравится.",
+      "es": "Me gusta esto.",
+      "pt": "Gosto disso.",
+      "fr": "Ça me plaît.",
+      "it": "Mi piace questo.",
+      "en": "I like this.",
+      "de": "Das gefällt mir.",
+      "sv": "Jag gillar det här.",
+      "tt": "Миңа бу ошый.",
+      "tr": "Bunu beğeniyorum.",
+      "fi": "Pidän tästä.",
+      "el": "Μου αρέσει αυτό."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Я только смотрю.",
+      "es": "Solo estoy mirando.",
+      "pt": "Só estou olhando.",
+      "fr": "Je regarde seulement.",
+      "it": "Sto solo guardando.",
+      "en": "I'm just looking.",
+      "de": "Ich schaue nur.",
+      "sv": "Jag tittar bara.",
+      "tt": "Мин бары тик карыйм.",
+      "tr": "Sadece bakıyorum.",
+      "fi": "Katson vain.",
+      "el": "Απλώς κοιτάζω."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Я возьму это.",
+      "es": "Me lo llevo.",
+      "pt": "Vou levar este.",
+      "fr": "Je prends celui-ci.",
+      "it": "Prendo questo.",
+      "en": "I'll take this one.",
+      "de": "Das nehme ich.",
+      "sv": "Jag tar den här.",
+      "tt": "Мин моны алам.",
+      "tr": "Bunu alıyorum.",
+      "fi": "Otan tämän.",
+      "el": "Το παίρνω αυτό."
+     }
+    },
+    {
+     "translations": {
+      "ru": "У вас есть…?",
+      "es": "¿Tiene…?",
+      "pt": "Você tem…?",
+      "fr": "Avez-vous… ?",
+      "it": "Avete…?",
+      "en": "Do you have…?",
+      "de": "Haben Sie…?",
+      "sv": "Har ni…?",
+      "tt": "Сездә … бармы?",
+      "tr": "Sizde … var mı?",
+      "fi": "Onko teillä…?",
+      "el": "Έχετε…;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Можно расплатиться картой?",
+      "es": "¿Puedo pagar con tarjeta?",
+      "pt": "Posso pagar com cartão?",
+      "fr": "Puis-je payer par carte ?",
+      "it": "Posso pagare con la carta?",
+      "en": "Can I pay by card?",
+      "de": "Kann ich mit Karte zahlen?",
+      "sv": "Kan jag betala med kort?",
+      "tt": "Карта белән түләп булама?",
+      "tr": "Kartla ödeyebilir miyim?",
+      "fi": "Voinko maksaa kortilla?",
+      "el": "Μπορώ να πληρώσω με κάρτα;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Это бесплатно?",
+      "es": "¿Es gratis?",
+      "pt": "É grátis?",
+      "fr": "C'est gratuit ?",
+      "it": "È gratis?",
+      "en": "Is it free?",
+      "de": "Ist es kostenlos?",
+      "sv": "Är det gratis?",
+      "tt": "Бу бушкамы?",
+      "tr": "Bedava mı?",
+      "fi": "Onko se ilmainen?",
+      "el": "Είναι δωρεάν;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Хорошо, я подумаю.",
+      "es": "Está bien, lo pensaré.",
+      "pt": "Está bem, vou pensar.",
+      "fr": "D'accord, je vais réfléchir.",
+      "it": "Va bene, ci penserò.",
+      "en": "Okay, I'll think about it.",
+      "de": "In Ordnung, ich überlege es mir.",
+      "sv": "Okej, jag ska tänka på det.",
+      "tt": "Яхшы, уйлап карыйм.",
+      "tr": "Tamam, düşüneceğim.",
+      "fi": "Hyvä on, mietin.",
+      "el": "Εντάξει, θα το σκεφτώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Где касса?",
+      "es": "¿Dónde está la caja?",
+      "pt": "Onde é o caixa?",
+      "fr": "Où est la caisse ?",
+      "it": "Dov'è la cassa?",
+      "en": "Where is the checkout?",
+      "de": "Wo ist die Kasse?",
+      "sv": "Var är kassan?",
+      "tt": "Касса кайда?",
+      "tr": "Kasa nerede?",
+      "fi": "Missä kassa on?",
+      "el": "Πού είναι το ταμείο;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Пакет, пожалуйста.",
+      "es": "Una bolsa, por favor.",
+      "pt": "Uma sacola, por favor.",
+      "fr": "Un sac, s'il vous plaît.",
+      "it": "Una busta, per favore.",
+      "en": "A bag, please.",
+      "de": "Eine Tüte, bitte.",
+      "sv": "En påse, tack.",
+      "tt": "Капчык, зинһар.",
+      "tr": "Bir poşet, lütfen.",
+      "fi": "Kassin, kiitos.",
+      "el": "Μία σακούλα, παρακαλώ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "airport",
+   "nameRu": "В аэропорту",
+   "phrases": [
+    {
+     "translations": {
+      "ru": "Где стойка регистрации?",
+      "es": "¿Dónde está el mostrador de facturación?",
+      "pt": "Onde fica o balcão de check-in?",
+      "fr": "Où se trouve le comptoir d'enregistrement ?",
+      "it": "Dov'è il banco del check-in?",
+      "en": "Where is the check-in desk?",
+      "de": "Wo ist der Check-in-Schalter?",
+      "sv": "Var är incheckningen?",
+      "tt": "Теркәү урыны кайда?",
+      "tr": "Check-in bankosu nerede?",
+      "fi": "Missä lähtöselvitystiski on?",
+      "el": "Πού είναι το check-in;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Где выход на посадку?",
+      "es": "¿Dónde está la puerta de embarque?",
+      "pt": "Onde é o portão de embarque?",
+      "fr": "Où est la porte d'embarquement ?",
+      "it": "Dov'è il cancello d'imbarco?",
+      "en": "Where is the boarding gate?",
+      "de": "Wo ist das Gate?",
+      "sv": "Var är gaten?",
+      "tt": "Самолетка утыру капкасы кайда?",
+      "tr": "Uçağa biniş kapısı nerede?",
+      "fi": "Missä lähtöportti on?",
+      "el": "Πού είναι η πύλη επιβίβασης;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Я потерял багаж.",
+      "es": "He perdido mi equipaje.",
+      "pt": "Perdi minha bagagem.",
+      "fr": "J'ai perdu mes bagages.",
+      "it": "Ho perso i bagagli.",
+      "en": "I lost my luggage.",
+      "de": "Ich habe mein Gepäck verloren.",
+      "sv": "Jag har tappat bort mitt bagage.",
+      "tt": "Мин йөгемне югалттым.",
+      "tr": "Bagajımı kaybettim.",
+      "fi": "Kadotin matkatavarani.",
+      "el": "Έχασα τις αποσκευές μου."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Мой рейс задерживается.",
+      "es": "Mi vuelo está retrasado.",
+      "pt": "Meu voo está atrasado.",
+      "fr": "Mon vol est retardé.",
+      "it": "Il mio volo è in ritardo.",
+      "en": "My flight is delayed.",
+      "de": "Mein Flug hat Verspätung.",
+      "sv": "Mitt flyg är försenat.",
+      "tt": "Минем рейс тоткарлана.",
+      "tr": "Uçağım rötarlı.",
+      "fi": "Lentoni on myöhässä.",
+      "el": "Η πτήση μου έχει καθυστέρηση."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Где можно взять такси?",
+      "es": "¿Dónde puedo tomar un taxi?",
+      "pt": "Onde posso pegar um táxi?",
+      "fr": "Où puis-je prendre un taxi ?",
+      "it": "Dove posso prendere un taxi?",
+      "en": "Where can I get a taxi?",
+      "de": "Wo kann ich ein Taxi nehmen?",
+      "sv": "Var kan jag ta en taxi?",
+      "tt": "Такси кайда табыла?",
+      "tr": "Taksi nereden bulurum?",
+      "fi": "Mistä saan taksin?",
+      "el": "Πού μπορώ να πάρω ταξί;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Когда вылетает мой рейс?",
+      "es": "¿Cuándo sale mi vuelo?",
+      "pt": "Quando sai meu voo?",
+      "fr": "Quand part mon vol ?",
+      "it": "Quando parte il mio volo?",
+      "en": "When does my flight leave?",
+      "de": "Wann fliegt mein Flug ab?",
+      "sv": "När går mitt flyg?",
+      "tt": "Минем рейс качан оча?",
+      "tr": "Uçağım ne zaman kalkıyor?",
+      "fi": "Milloin lentoni lähtee?",
+      "el": "Πότε αναχωρεί η πτήση μου;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Где можно обменять валюту?",
+      "es": "¿Dónde puedo cambiar dinero?",
+      "pt": "Onde posso trocar dinheiro?",
+      "fr": "Où puis-je changer de l'argent ?",
+      "it": "Dove posso cambiare denaro?",
+      "en": "Where can I exchange money?",
+      "de": "Wo kann ich Geld wechseln?",
+      "sv": "Var kan jag växla pengar?",
+      "tt": "Акча кайда алыштырып була?",
+      "tr": "Döviz nerede değiştirebilirim?",
+      "fi": "Missä voin vaihtaa rahaa?",
+      "el": "Πού μπορώ να ανταλλάξω χρήματα;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Где я получу свой багаж?",
+      "es": "¿Dónde recojo mi equipaje?",
+      "pt": "Onde pego minha bagagem?",
+      "fr": "Où puis-je récupérer mes bagages ?",
+      "it": "Dove ritiro i miei bagagli?",
+      "en": "Where do I collect my luggage?",
+      "de": "Wo bekomme ich mein Gepäck?",
+      "sv": "Var hämtar jag mitt bagage?",
+      "tt": "Йөгемне кайда алам?",
+      "tr": "Bagajımı nereden alırım?",
+      "fi": "Mistä noudatan matkatavarani?",
+      "el": "Πού παραλαμβάνω τις αποσκευές μου;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Вот мой паспорт.",
+      "es": "Aquí tiene mi pasaporte.",
+      "pt": "Aqui está meu passaporte.",
+      "fr": "Voici mon passeport.",
+      "it": "Ecco il mio passaporto.",
+      "en": "Here is my passport.",
+      "de": "Hier ist mein Reisepass.",
+      "sv": "Här är mitt pass.",
+      "tt": "Минә минем паспортым.",
+      "tr": "İşte pasaportum.",
+      "fi": "Tässä on passini.",
+      "el": "Ορίστε το διαβατήριό μου."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Я опоздаю на рейс.",
+      "es": "Voy a perder el vuelo.",
+      "pt": "Vou perder meu voo.",
+      "fr": "Je vais rater mon vol.",
+      "it": "Sto per perdere il volo.",
+      "en": "I'm going to miss my flight.",
+      "de": "Ich werde meinen Flug verpassen.",
+      "sv": "Jag kommer att missa mitt flyg.",
+      "tt": "Мин рейска соңга калам.",
+      "tr": "Uçağı kaçıracağım.",
+      "fi": "Menetän lentoni.",
+      "el": "Θα χάσω την πτήση μου."
+     }
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "nameRu": "В отеле",
+   "phrases": [
+    {
+     "translations": {
+      "ru": "У меня забронирован номер.",
+      "es": "Tengo una reserva.",
+      "pt": "Tenho uma reserva.",
+      "fr": "J'ai une réservation.",
+      "it": "Ho una prenotazione.",
+      "en": "I have a reservation.",
+      "de": "Ich habe eine Reservierung.",
+      "sv": "Jag har en bokning.",
+      "tt": "Минем бронь бар.",
+      "tr": "Rezervasyonum var.",
+      "fi": "Minulla on varaus.",
+      "el": "Έχω κράτηση."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Ключ от номера, пожалуйста.",
+      "es": "La llave de la habitación, por favor.",
+      "pt": "A chave do quarto, por favor.",
+      "fr": "La clé de la chambre, s'il vous plaît.",
+      "it": "La chiave della camera, per favore.",
+      "en": "The room key, please.",
+      "de": "Den Zimmerschlüssel, bitte.",
+      "sv": "Nyckeln till rummet, tack.",
+      "tt": "Бүлмә ачкычын, зинһар.",
+      "tr": "Oda anahtarını, lütfen.",
+      "fi": "Huoneen avaimen, kiitos.",
+      "el": "Το κλειδί του δωματίου, παρακαλώ."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Во сколько завтрак?",
+      "es": "¿A qué hora es el desayuno?",
+      "pt": "A que horas é o café da manhã?",
+      "fr": "À quelle heure est le petit-déjeuner ?",
+      "it": "A che ora è la colazione?",
+      "en": "What time is breakfast?",
+      "de": "Wann gibt es Frühstück?",
+      "sv": "När är frukosten?",
+      "tt": "Иртәнге аш качан?",
+      "tr": "Kahvaltı saat kaçta?",
+      "fi": "Milloin aamiainen on?",
+      "el": "Τι ώρα είναι το πρωινό;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Интернет не работает.",
+      "es": "Internet no funciona.",
+      "pt": "A internet não funciona.",
+      "fr": "Internet ne fonctionne pas.",
+      "it": "Internet non funziona.",
+      "en": "The internet doesn't work.",
+      "de": "Das Internet funktioniert nicht.",
+      "sv": "Internet fungerar inte.",
+      "tt": "Интернет эшләми.",
+      "tr": "İnternet çalışmıyor.",
+      "fi": "Internet ei toimi.",
+      "el": "Το ίντερνετ δεν λειτουργεί."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Сколько за ночь?",
+      "es": "¿Cuánto por noche?",
+      "pt": "Quanto por noite?",
+      "fr": "Combien par nuit ?",
+      "it": "Quanto costa a notte?",
+      "en": "How much per night?",
+      "de": "Wie viel pro Nacht?",
+      "sv": "Hur mycket per natt?",
+      "tt": "Бер төн ничә тора?",
+      "tr": "Gece başına ne kadar?",
+      "fi": "Paljonko yksi yö maksaa?",
+      "el": "Πόσο κοστίζει τη νύχτα;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Кондиционер не работает.",
+      "es": "El aire acondicionado no funciona.",
+      "pt": "O ar-condicionado não funciona.",
+      "fr": "La climatisation ne fonctionne pas.",
+      "it": "L'aria condizionata non funziona.",
+      "en": "The air conditioning doesn't work.",
+      "de": "Die Klimaanlage funktioniert nicht.",
+      "sv": "Klimatanläggningen fungerar inte.",
+      "tt": "Кондиционер эшләми.",
+      "tr": "Klima çalışmıyor.",
+      "fi": "Ilmastointi ei toimi.",
+      "el": "Το κλιματιστικό δεν λειτουργεί."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Мне нужно такси в аэропорт.",
+      "es": "Necesito un taxi al aeropuerto.",
+      "pt": "Preciso de um táxi ao aeroporto.",
+      "fr": "J'ai besoin d'un taxi pour l'aéroport.",
+      "it": "Mi serve un taxi per l'aeroporto.",
+      "en": "I need a taxi to the airport.",
+      "de": "Ich brauche ein Taxi zum Flughafen.",
+      "sv": "Jag behöver en taxi till flygplatsen.",
+      "tt": "Миңа аэропортка такси кирәк.",
+      "tr": "Havalimanına taksi gerekiyor.",
+      "fi": "Tarvitsen taksin lentokentälle.",
+      "el": "Χρειάζομαι ταξί για το αεροδρόμιο."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Можно выехать позже?",
+      "es": "¿Puedo salir más tarde?",
+      "pt": "Posso sair mais tarde?",
+      "fr": "Puis-je partir plus tard ?",
+      "it": "Posso andarmene più tardi?",
+      "en": "Can I check out later?",
+      "de": "Kann ich später auschecken?",
+      "sv": "Kan jag checka ut senare?",
+      "tt": "Соңрак чыгып булама?",
+      "tr": "Daha sonra çıkabilir miyim?",
+      "fi": "Voinko lähteä myöhemmin?",
+      "el": "Μπορώ να φύγω αργότερα;"
+     }
+    },
+    {
+     "translations": {
+      "ru": "Спасибо, всё было отлично.",
+      "es": "Gracias, todo fue genial.",
+      "pt": "Obrigado, tudo foi ótimo.",
+      "fr": "Merci, tout était parfait.",
+      "it": "Grazie, è stato tutto ottimo.",
+      "en": "Thank you, everything was great.",
+      "de": "Danke, alles war großartig.",
+      "sv": "Tack, allt var utmärkt.",
+      "tt": "Рәхмәт, барысы бик яхшы булды.",
+      "tr": "Teşekkürler, her şey harikaydı.",
+      "fi": "Kiitos, kaikki oli loistavaa.",
+      "el": "Ευχαριστώ, όλα ήταν υπέροχα."
+     }
+    },
+    {
+     "translations": {
+      "ru": "Есть ли свободный номер?",
+      "es": "¿Tienen habitaciones libres?",
+      "pt": "Vocês têm quartos livres?",
+      "fr": "Avez-vous des chambres libres ?",
+      "it": "Avete camere libere?",
+      "en": "Do you have a room available?",
+      "de": "Haben Sie ein Zimmer frei?",
+      "sv": "Har ni lediga rum?",
+      "tt": "Буш бүлмә бармы?",
+      "tr": "Boş odanız var mı?",
+      "fi": "Onko teillä vapaita huoneita?",
+      "el": "Έχετε ελεύθερα δωμάτια;"
+     }
+    }
+   ]
+  }
+ ]
+}
