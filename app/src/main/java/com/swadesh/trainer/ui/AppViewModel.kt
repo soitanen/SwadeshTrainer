@@ -1,11 +1,17 @@
 package com.swadesh.trainer.ui
 
 import android.app.Application
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.viewModelScope
+import com.swadesh.trainer.data.ApkDownloader
+import com.swadesh.trainer.data.DownloadResult
+import com.swadesh.trainer.data.GitHubRelease
 import com.swadesh.trainer.data.Language
 import com.swadesh.trainer.data.ListLevel
 import com.swadesh.trainer.data.MistakeRecord
@@ -18,8 +24,11 @@ import com.swadesh.trainer.data.SessionStorage
 import com.swadesh.trainer.data.SettingsStore
 import com.swadesh.trainer.data.SwadeshDatabase
 import com.swadesh.trainer.data.SwadeshRepo
+import com.swadesh.trainer.data.UpdateChecker
 import com.swadesh.trainer.logic.QuizEngine
 import com.swadesh.trainer.logic.SessionResult
+import com.swadesh.trainer.R
+import kotlinx.coroutines.launch
 
 /** Экраны приложения. */
 sealed interface Screen {
@@ -100,6 +109,94 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     /** Готов ли системный синтез речи. */
     val ttsReady: Boolean get() = tts.ready
+
+    // ---------- Обновления ----------
+
+    private val updateChecker = UpdateChecker(app)
+    private val apkDownloader = ApkDownloader(app)
+
+    /** Статус проверки обновления. */
+    enum class UpdateStatus {
+        IDLE, CHECKING, AVAILABLE, NONE, ERROR, DOWNLOADING, DOWNLOADED
+    }
+
+    var updateStatus by mutableStateOf(UpdateStatus.IDLE)
+        private set
+    var updateRelease by mutableStateOf<GitHubRelease?>(null)
+        private set
+    var updateError by mutableStateOf<String?>(null)
+        private set
+    var updateProgress by mutableIntStateOf(0)
+        private set
+    var updateApkFile by mutableStateOf<java.io.File?>(null)
+        private set
+
+    /** Проверить наличие обновления на GitHub (фоново). */
+    fun checkForUpdate() {
+        updateStatus = UpdateStatus.CHECKING
+        updateError = null
+        viewModelScope.launch {
+            try {
+                val release = updateChecker.checkForUpdate()
+                if (release == null) {
+                    updateStatus = UpdateStatus.NONE
+                } else {
+                    updateStatus = UpdateStatus.AVAILABLE
+                    updateRelease = release
+                }
+            } catch (e: Exception) {
+                updateStatus = UpdateStatus.ERROR
+                updateError = e.message ?: contextString(R.string.update_error)
+            }
+        }
+    }
+
+    /** Скачать APK и подготовить к установке. */
+    fun downloadUpdate() {
+        val release = updateRelease ?: return
+        val url = release.downloadUrl ?: return
+        updateStatus = UpdateStatus.DOWNLOADING
+        updateProgress = 0
+        viewModelScope.launch {
+            val result = apkDownloader.download(url)
+            when (result) {
+                is DownloadResult.Success -> {
+                    updateApkFile = result.file
+                    updateStatus = UpdateStatus.DOWNLOADED
+                    updateProgress = 100
+                }
+                is DownloadResult.Failure -> {
+                    updateStatus = UpdateStatus.ERROR
+                    updateError = result.message
+                }
+            }
+        }
+    }
+
+    /** Установить скачанный APK через системный инсталлятор. */
+    fun installUpdate() {
+        val file = updateApkFile ?: return
+        val uri = apkDownloader.getInstallUri(file)
+        val intent = Intent(Intent.ACTION_VIEW).apply {
+            setDataAndType(uri, "application/vnd.android.package-archive")
+            flags = Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        }
+        // Запускаем установку из контекста приложения
+        app.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    }
+
+    /** Сбросить состояние обновления. */
+    fun resetUpdateState() {
+        updateStatus = UpdateStatus.IDLE
+        updateRelease = null
+        updateError = null
+        updateProgress = 0
+        updateApkFile = null
+    }
+
+    private fun contextString(id: Int): String {
+        return app.getString(id)
+    }
 
     /** Есть ли на устройстве голос для языка [code]. */
     fun ttsAvailable(code: String): Boolean = tts.isAvailable(code)

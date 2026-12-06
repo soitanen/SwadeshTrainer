@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Тренажёр Сводеша</string>
+
+    <!-- Обновления -->
+    <string name="update_available">Доступна новая версия %1$s</string>
+    <string name="update_checking">Проверка обновлений…</string>
+    <string name="update_no_update">У вас уже последняя версия</string>
+    <string name="update_downloading">Загрузка обновления…</string>
+    <string name="update_downloaded">Обновление загружено. Установить теперь?</string>
+    <string name="update_install">Установить</string>
+    <string name="update_later">Позже</string>
+    <string name="update_error">Не удалось проверить обновления</string>
+    <string name="update_check_button">Проверить обновления</string>
 </resources>

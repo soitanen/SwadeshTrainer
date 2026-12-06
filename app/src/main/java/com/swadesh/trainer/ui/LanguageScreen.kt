@@ -32,13 +32,16 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.swadesh.trainer.data.Language
 import com.swadesh.trainer.data.ListLevel
 import com.swadesh.trainer.data.PairSetup
+import com.swadesh.trainer.data.UpdateStatus
 import com.swadesh.trainer.data.pluralRu
 import com.swadesh.trainer.data.pluralRuPhrase
 
@@ -46,6 +49,15 @@ import com.swadesh.trainer.data.pluralRuPhrase
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LanguageScreen(vm: AppViewModel) {
+    var showNoUpdate by remember { mutableStateOf(false) }
+    var showUpdateError by remember { mutableStateOf(false) }
+    var updateErrorMsg by remember { mutableStateOf("") }
+
+    // Авто-проверка обновлений при открытии экрана
+    LaunchedEffect(Unit) {
+        vm.checkForUpdate()
+    }
+
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -177,7 +189,49 @@ fun LanguageScreen(vm: AppViewModel) {
             val suffix = if (vm.history.isEmpty()) "" else " · ${vm.history.size}"
             Text("История занятий$suffix")
         }
+        Spacer(Modifier.height(12.dp))
+        val ctx = LocalContext.current
+        OutlinedButton(
+            onClick = { vm.checkForUpdate() },
+            modifier = Modifier.fillMaxWidth(),
+        ) {
+            Text(
+                when (vm.updateStatus) {
+                    AppViewModel.UpdateStatus.CHECKING -> "Проверка…"
+                    else -> ctx.getString(com.swadesh.trainer.R.string.update_check_button)
+                },
+                style = MaterialTheme.typography.titleMedium,
+            )
+        }
         Spacer(Modifier.height(32.dp))
+    }
+
+    // Диалоги обновлений
+    when (vm.updateStatus) {
+        AppViewModel.UpdateStatus.AVAILABLE -> {
+            val release = vm.updateRelease ?: return
+            UpdateDialog(
+                release = release,
+                onInstall = { vm.downloadUpdate() },
+                onDismiss = { vm.resetUpdateState() },
+            )
+        }
+        AppViewModel.UpdateStatus.DOWNLOADED -> {
+            UpdateDialog(
+                release = vm.updateRelease ?: return,
+                onInstall = { vm.installUpdate() },
+                onDismiss = { vm.resetUpdateState() },
+                isDownloading = false,
+                isReadyToInstall = true,
+            )
+        }
+        AppViewModel.UpdateStatus.ERROR -> {
+            UpdateErrorDialog(
+                message = vm.updateError ?: "Неизвестная ошибка",
+                onDismiss = { vm.resetUpdateState() },
+            )
+        }
+        else -> Unit
     }
 }
 
