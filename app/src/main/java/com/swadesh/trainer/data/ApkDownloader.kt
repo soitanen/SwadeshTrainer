@@ -19,9 +19,11 @@ sealed class DownloadResult {
 class ApkDownloader(private val context: Context) {
 
     private val downloadDir: File by lazy {
-        context.getExternalCacheDir()?.let { File(it, "apk") }
+        val d = context.getExternalCacheDir()?.let { File(it, "apk") }
             ?: File(context.cacheDir, "apk")
-    }.also { it.mkdirs() }
+        d.mkdirs()
+        d
+    }
 
     /**
      * Скачивает APK по [url] и возвращает File с результатом.

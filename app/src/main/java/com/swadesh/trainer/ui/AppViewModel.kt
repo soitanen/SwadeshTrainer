@@ -182,7 +182,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             flags = Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_CLEAR_TOP
         }
         // Запускаем установку из контекста приложения
-        app.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        (getApplication() as android.app.Application).startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     }
 
     /** Сбросить состояние обновления. */
@@ -195,7 +195,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun contextString(id: Int): String {
-        return app.getString(id)
+        return (getApplication() as android.app.Application).getString(id)
     }
 
     /** Есть ли на устройстве голос для языка [code]. */

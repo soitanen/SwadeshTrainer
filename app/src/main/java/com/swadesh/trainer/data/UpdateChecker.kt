@@ -59,8 +59,8 @@ class UpdateChecker(private val context: Context) {
         val url = URL(apiUrl)
         val connection = url.openConnection() as HttpURLConnection
         connection.requestMethod = "GET"
-        connection.requestProperty("Accept", "application/vnd.github+json")
-        connection.requestProperty("User-Agent", "SwadeshTrainer")
+        connection.setRequestProperty("Accept", "application/vnd.github+json")
+        connection.setRequestProperty("User-Agent", "SwadeshTrainer")
         connection.connectTimeout = 10000
         connection.readTimeout = 10000
 

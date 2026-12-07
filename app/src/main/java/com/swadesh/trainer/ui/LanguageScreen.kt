@@ -41,9 +41,9 @@ import androidx.compose.ui.unit.dp
 import com.swadesh.trainer.data.Language
 import com.swadesh.trainer.data.ListLevel
 import com.swadesh.trainer.data.PairSetup
-import com.swadesh.trainer.data.UpdateStatus
 import com.swadesh.trainer.data.pluralRu
 import com.swadesh.trainer.data.pluralRuPhrase
+import com.swadesh.trainer.ui.AppViewModel.UpdateStatus
 
 /** Экран выбора пары языков и настроек занятия. */
 @OptIn(ExperimentalMaterial3Api::class)
